@@ -1,0 +1,79 @@
+#alpha{
+border:5px solid lightgreen;
+padding:20px 50px;
+margin:20px;
+}
+#bravo{
+    border:1px solid skyblue;
+    width:1200px;
+    height:30px;
+    margin:25px;
+    background-color: aqua;
+    padding:3px;
+}
+.charlie{
+    display: inline-block;
+    background-color:lightgreen;
+    font-size:25px;
+    margin-right:5px;
+
+}
+nav{
+    background-color: black;
+    padding:0px;
+    Margin:50px 50px 50px 50px;
+}
+li a{
+    display:flex;
+    background-color: black;
+color:white;
+padding:14px 20px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+text-decoration: none;
+margin:5px 10px 5px 8px
+}
+ #lemo{  
+    display: flex;
+      list-style-type: none; 
+}
+ a{
+    background-color:transparent;
+    list-style-type: none;
+}
+#sec{
+    margin:30px;
+}
+#pseudo{
+    text-decoration: line-through;
+
+}
+#tejas{
+    text-decoration: underline;
+}
+caption{
+    text-align: center;
+    caption-side: top;
+}
+#delta{
+    background-color: rgb(6, 6, 142);
+    color: aliceblue;
+    text-align: center;
+    font-size: 35px;
+    display: block;
+    width:900px;
+    height:70px;
+    padding: 20px 10px 10px 10px;
+}
+#lamda{
+    background-color: rgb(1, 1, 50);
+    color:aliceblue;
+    text-align: center;
+}
+#star{
+    width:220px;
+    height:15px;
+    position:absolute;
+    left:105px;
+    top:5px;
+
+}
